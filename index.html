@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu de panier</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="blog-car">
+        <nav>
+            <h1>Jeu de panier</h1>
+            <img src="Image-photo/5141.webp" alt="photo-d-une-fille">
+            <legend>Jouer sans stress</legend>
+        </nav>
+        <section class="PlanDuJeu">
+            <input type="text" name="objet" id="MotsSaisie" placeholder="Entre un nom ...">
+            <button type="submit" id="Ajouter" onclick="SubmitAjouter()">Ajouter au panier</button>
+            <button type="Reset" id="Supprimer">Nettoyer le panier</button>
+            <button type="submit" id="Afficher" onclick="Afficher()">Afficher la liste trier A-Z</button>
+        </section>
+        <!-- champ pour les mots en desordres-->
+        <section class="Active" id="ListeJeu">
+            <h2>La liste sans trie par l'ordre alphabetique est :</h2>
+            <ol id="listeSaisie"></ol>
+        </section><hr>
+        <!-- Champ pour les mots en ordre -->
+        <section class="Odre" id="ListeOdre">
+            <h2>La liste avec trie par l'ordre alphabetique est :</h2>
+            <ol id="MotsOrdre"></ol>
+        </section>
+
+    </div>
+</body>
+</html>
